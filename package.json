@@ -1,0 +1,9 @@
+{
+  "name": "unsloth-desktop-cli",
+  "version": "0.1.939",
+  "type": "module",
+  "description": "Local desktop profile and QLoRA recipe helper for Unsloth Desktop",
+  "scripts": {
+    "status": "node src/cli.mjs status --profile rtx-24gb"
+  }
+}
